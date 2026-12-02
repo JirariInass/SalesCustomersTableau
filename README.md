@@ -2,10 +2,7 @@
 
 Two interactive Tableau dashboards that help **sales managers** and **executives** analyze sales performance and customer behavior, with year-over-year comparisons and dynamic filtering.
 
-> 🔗 **Live dashboard:** _add your Tableau Public link here_
-
-![Sales Dashboard](images/sales_dashboard.png)
-![Customer Dashboard](images/customer_dashboard.png)
+> 🔗 **Live dashboard:** (https://public.tableau.com:9443/views/Sales-CustomerDashboards/CustomerDashboard?:language=fr-FR&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
 
 ---
 
